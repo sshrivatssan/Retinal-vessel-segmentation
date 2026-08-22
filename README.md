@@ -81,21 +81,24 @@ All three architectures are trained and evaluated using a common experimental co
 
 ## Results
 
-The test-set segmentation performance of Attention U-Net, U²-Net, and UNet3+ across DRIVE, STARE, and HRF is summarized below.
+The test-set segmentation performance of Attention U-Net, U²-Net, and
+UNet3+ across DRIVE, STARE, and HRF is summarized below.
 
-| Dataset | Model | Dice | MCC | Accuracy | Precision | Sensitivity | Specificity | AUC | SSIM | IoU |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| DRIVE | Attention U-Net | 0.6813 | 0.6522 | 0.9460 | 0.7041 | **0.6600** | 0.9734 | **0.9110** | 0.5905 | 0.5167 |
-| DRIVE | U²-Net | 0.7065 | 0.6888 | 0.9544 | 0.8094 | 0.6268 | 0.9858 | 0.8702 | 0.6607 | 0.5462 |
-| DRIVE | **UNet3+** | **0.7195** | **0.7028** | **0.9564** | **0.8233** | 0.6389 | **0.9868** | 0.9062 | **0.6875** | **0.5619** |
-| STARE | Attention U-Net | 0.6965 | 0.6741 | 0.9557 | 0.7412 | 0.6568 | 0.9808 | **0.9253** | 0.6926 | 0.5343 |
-| STARE | **U²-Net** | **0.7301** | **0.7085** | 0.9565 | 0.7834 | **0.6836** | 0.9822 | 0.9157 | 0.6735 | **0.5749** |
-| STARE | UNet3+ | 0.6890 | 0.6742 | **0.9591** | **0.7937** | 0.6087 | **0.9873** | 0.9168 | **0.7133** | 0.5255 |
-| HRF | Attention U-Net | 0.6132 | 0.5878 | 0.9486 | 0.6630 | 0.5704 | 0.9777 | 0.8765 | 0.5311 | 0.4422 |
-| HRF | U²-Net | 0.6682 | 0.6484 | 0.9554 | 0.7427 | **0.6073** | 0.9832 | 0.8577 | 0.5763 | 0.5018 |
-| HRF | **UNet3+** | **0.7005** | **0.6889** | **0.9599** | **0.8275** | 0.6072 | **0.9894** | **0.9053** | **0.6154** | **0.5390** |
+| Dataset | Model | Accuracy | F1-Score | MCC | AUC | SSIM |
+|---|---|---:|---:|---:|---:|---:|
+| DRIVE | Attention U-Net | 0.9460 | 0.6813 | 0.6522 | **0.9110** | 0.5905 |
+| DRIVE | U²-Net | 0.9544 | 0.7065 | 0.6888 | 0.8702 | 0.6607 |
+| DRIVE | UNet3+ | **0.9564** | **0.7195** | **0.7028** | 0.9062 | **0.6875** |
+| STARE | Attention U-Net | 0.9557 | 0.6965 | 0.6741 | **0.9253** | 0.6926 |
+| STARE | U²-Net | 0.9565 | **0.7301** | **0.7085** | 0.9157 | 0.6735 |
+| STARE | UNet3+ | **0.9591** | 0.6890 | 0.6742 | 0.9168 | **0.7133** |
+| HRF | Attention U-Net | 0.9486 | 0.6132 | 0.5878 | 0.8765 | 0.5311 |
+| HRF | U²-Net | 0.9554 | 0.6682 | 0.6484 | 0.8577 | 0.5763 |
+| HRF | UNet3+ | **0.9599** | **0.7005** | **0.6889** | **0.9053** | **0.6154** |
 
-UNet3+ achieves the highest Dice score on **DRIVE (0.7195)** and **HRF (0.7005)**, while U²-Net obtains the highest Dice score on **STARE (0.7301)**.
+UNet3+ achieves the highest F1-score on **DRIVE (0.7195)** and
+**HRF (0.7005)**, while U²-Net achieves the highest F1-score on
+**STARE (0.7301)**.
 
 ## Qualitative Results
 
