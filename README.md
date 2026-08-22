@@ -108,19 +108,19 @@ Representative retinal vessel segmentation outputs from DRIVE, STARE, and HRF ar
 
 | Input Image | Ground Truth | U²-Net | UNet3+ |
 |---|---|---|---|
-| ![](images/DRIVE/01_Input.png) | ![](images/DRIVE/02_GroundTruth.png) | ![](images/DRIVE/03_U2Net.png) | ![](images/DRIVE/04_UNet3Plus.png) |
+| ![](images/DRIVE/01_Input.png) | ![](images/DRIVE/02_GroundTruth.png) | ![](images/DRIVE/03_U2Net.png) | ![](images/DRIVE/03_UNet3Plus.png) |
 
 ### STARE
 
 | Input Image | Ground Truth | U²-Net | UNet3+ |
 |---|---|---|---|
-| ![](images/STARE/01_Input.png) | ![](images/STARE/02_GroundTruth.png) | ![](images/STARE/03_U2Net.png) | ![](images/STARE/04_UNet3Plus.png) |
+| ![](images/STARE/01_Input.png) | ![](images/STARE/02_GroundTruth.png) | ![](images/STARE/03_U2Net.png) | ![](images/STARE/03_UNet3Plus.png) |
 
 ### HRF
 
 | Input Image | Ground Truth | U²-Net | UNet3+ |
 |---|---|---|---|
-| ![](images/HRF/01_Input.png) | ![](images/HRF/02_GroundTruth.png) | ![](images/HRF/03_U2Net.png) | ![](images/HRF/04_UNet3Plus.png) |
+| ![](images/HRF/01_Input.png) | ![](images/HRF/02_GroundTruth.png) | ![](images/HRF/03_U2Net.png) | ![](images/HRF/03_UNet3Plus.png) |
 
 
 ## Repository Structure
